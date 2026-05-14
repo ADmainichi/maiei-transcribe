@@ -1,0 +1,15 @@
+# 環境変数（APIキー含む）— 絶対にコミットしない
+.env.local
+.env*.local
+
+# Next.js ビルド生成物
+.next/
+out/
+
+# 依存パッケージ（容量大）
+node_modules/
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
